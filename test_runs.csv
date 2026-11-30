@@ -1,0 +1,43 @@
+run_id,date,suite,test_id,test_name,outcome,duration_s
+RUN-1,2026-11-02,Login,TC-101,Login with valid user,Passed,4.4
+RUN-1,2026-11-02,Login,TC-102,Login with wrong password,Passed,2.5
+RUN-1,2026-11-02,Login,TC-103,Password reset email,Passed,8.1
+RUN-1,2026-11-02,Laptop Setup,TC-201,Install standard software,Passed,1.6
+RUN-1,2026-11-02,Laptop Setup,TC-202,Join company Wi-Fi,Passed,6.8
+RUN-1,2026-11-02,Laptop Setup,TC-203,Enable disk encryption,Passed,4.9
+RUN-1,2026-11-02,Laptop Setup,TC-204,Map network drive,Failed,1.4
+RUN-1,2026-11-02,Ticket Portal,TC-301,Create IT ticket,Passed,6.5
+RUN-1,2026-11-02,Ticket Portal,TC-302,Attach screenshot to ticket,Passed,1.2
+RUN-1,2026-11-02,Ticket Portal,TC-303,Close resolved ticket,Passed,5.7
+RUN-2,2026-11-09,Login,TC-101,Login with valid user,Passed,1.6
+RUN-2,2026-11-09,Login,TC-102,Login with wrong password,Passed,1.8
+RUN-2,2026-11-09,Login,TC-103,Password reset email,Passed,5.6
+RUN-2,2026-11-09,Laptop Setup,TC-201,Install standard software,Passed,10.1
+RUN-2,2026-11-09,Laptop Setup,TC-202,Join company Wi-Fi,Passed,11.4
+RUN-2,2026-11-09,Laptop Setup,TC-203,Enable disk encryption,Passed,7.9
+RUN-2,2026-11-09,Laptop Setup,TC-204,Map network drive,Failed,7.3
+RUN-2,2026-11-09,Ticket Portal,TC-301,Create IT ticket,Passed,1.5
+RUN-2,2026-11-09,Ticket Portal,TC-302,Attach screenshot to ticket,Failed,1.4
+RUN-2,2026-11-09,Ticket Portal,TC-303,Close resolved ticket,Passed,3.3
+RUN-3,2026-11-16,Login,TC-101,Login with valid user,Passed,7.0
+RUN-3,2026-11-16,Login,TC-102,Login with wrong password,Passed,2.3
+RUN-3,2026-11-16,Login,TC-103,Password reset email,Passed,5.5
+RUN-3,2026-11-16,Laptop Setup,TC-201,Install standard software,Passed,6.9
+RUN-3,2026-11-16,Laptop Setup,TC-202,Join company Wi-Fi,Failed,7.1
+RUN-3,2026-11-16,Laptop Setup,TC-203,Enable disk encryption,Passed,8.4
+RUN-3,2026-11-16,Laptop Setup,TC-204,Map network drive,Failed,2.0
+RUN-3,2026-11-16,Ticket Portal,TC-301,Create IT ticket,Passed,7.2
+RUN-3,2026-11-16,Ticket Portal,TC-302,Attach screenshot to ticket,Passed,5.0
+RUN-3,2026-11-16,Ticket Portal,TC-303,Close resolved ticket,Passed,6.9
+RUN-4,2026-11-23,Login,TC-101,Login with valid user,Passed,1.5
+RUN-4,2026-11-23,Login,TC-102,Login with wrong password,Passed,1.5
+RUN-4,2026-11-23,Login,TC-103,Password reset email,Passed,3.1
+RUN-4,2026-11-23,Laptop Setup,TC-201,Install standard software,Passed,8.4
+RUN-4,2026-11-23,Laptop Setup,TC-202,Join company Wi-Fi,Failed,9.5
+RUN-4,2026-11-23,Laptop Setup,TC-203,Enable disk encryption,Passed,6.0
+RUN-4,2026-11-23,Laptop Setup,TC-204,Map network drive,Failed,11.1
+RUN-4,2026-11-23,Ticket Portal,TC-301,Create IT ticket,Passed,4.8
+RUN-4,2026-11-23,Ticket Portal,TC-302,Attach screenshot to ticket,Passed,9.7
+RUN-4,2026-11-23,Ticket Portal,TC-303,Close resolved ticket,Blocked,8.6
+RUN-4,2026-11-23,Login,TC-104,Login with SSO,Skipped,3.1
+RUN-4,2026-11-23,Ticket Portal,TC-304,,Passed,-2
